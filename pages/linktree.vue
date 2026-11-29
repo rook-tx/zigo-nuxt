@@ -8,7 +8,7 @@ const ganye = [
   { title: 'Bandcamp', url: 'https://wearezigo.bandcamp.com/track/ganye' },
   {
     title: 'Spotify',
-    url: 'https://open.spotify.com/track/5yxa2apdWQX91FxsWeuuVs',
+    url: 'https://open.spotify.com/track/7vCoqRfrWx2DyFyp8XfCxb',
   },
   {
     title: 'Apple Music',

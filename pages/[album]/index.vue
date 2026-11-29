@@ -2,8 +2,8 @@
 import disco from '@/assets/disco.json'
 import { useDiscoStore } from '@/stores/disco'
 import { formatHyperfollow } from '@/utils/helpers'
-const route = useRoute()
 
+const route = useRoute()
 const discoStore = useDiscoStore()
 
 const rdrAlbum = computed(() => {
@@ -72,7 +72,7 @@ useHead({
           >
             <svg-spotify fill="#e6e6e6" />
           </a>
-          
+
           <a
             v-if="rdrAlbum.apple"
             :href="`https://music.apple.com/${rdrAlbum.apple}`"
@@ -84,7 +84,8 @@ useHead({
           </a>
 
           <a
-            :href="`https://wearezigo.bandcamp.com/album/${rdrAlbum.slug}`"
+            v-if="rdrAlbum.bandcamp"
+            :href="`https://wearezigo.bandcamp.com/${rdrAlbum.bandcamp}`"
             :title="rdrAlbum.title + ' on Bandcamp'"
             target="_blank"
             rel="noopener"
@@ -93,6 +94,7 @@ useHead({
           </a>
 
           <a
+            v-if="rdrAlbum.soundcloud"
             :href="`https://soundcloud.com/wearezigo/${rdrAlbum.soundcloud}`"
             :title="rdrAlbum.title + ' on Soundcloud'"
             target="_blank"
